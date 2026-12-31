@@ -1,0 +1,31 @@
+samples: {'train': 489, 'val': 40, 'test': 40}
+{"model": "mean", "val": {"rmse": 1.2458641153506287, "mae": 1.0214668259683803, "pearson": null, "prediction_mean": 5.818995724374179, "prediction_sd": 0.0}, "test": {"rmse": 1.6238640810227298, "mae": 1.2610642173122535, "pearson": null, "prediction_mean": 5.818995724374179, "prediction_sd": 0.0}}
+seed=43 epoch=01 train_rmse=2.6152 val_rmse=1.4038
+seed=43 epoch=02 train_rmse=1.4636 val_rmse=1.3247
+seed=43 epoch=03 train_rmse=1.3265 val_rmse=1.3842
+seed=43 epoch=04 train_rmse=1.2973 val_rmse=1.3041
+seed=43 epoch=05 train_rmse=1.1546 val_rmse=1.3207
+seed=43 epoch=06 train_rmse=1.1506 val_rmse=1.3600
+seed=43 epoch=07 train_rmse=1.0537 val_rmse=1.4480
+seed=43 epoch=08 train_rmse=1.0274 val_rmse=1.5231
+seed=43 epoch=09 train_rmse=0.9532 val_rmse=1.3979
+{"model": "pepdaf", "seed": 43, "best_epoch": 4, "stopped_epoch": 9, "val": {"rmse": 1.304108203089515, "mae": 1.0286531373977659, "pearson": -0.18786886342530784, "prediction_mean": 5.543903970718384, "prediction_sd": 0.3801893024119898}, "test": {"rmse": 1.3316010825854425, "mae": 1.0371619811325075, "pearson": 0.634336206393984, "prediction_mean": 5.593254613876343, "prediction_sd": 0.5548984209264217}}
+seed=44 epoch=01 train_rmse=2.6272 val_rmse=1.1967
+seed=44 epoch=02 train_rmse=1.4674 val_rmse=1.4148
+seed=44 epoch=03 train_rmse=1.3505 val_rmse=1.2524
+seed=44 epoch=04 train_rmse=1.2668 val_rmse=1.3416
+seed=44 epoch=05 train_rmse=1.2161 val_rmse=1.3415
+seed=44 epoch=06 train_rmse=1.1162 val_rmse=1.4582
+{"model": "pepdaf", "seed": 44, "best_epoch": 1, "stopped_epoch": 6, "val": {"rmse": 1.1967051596216407, "mae": 0.8820865733146668, "pearson": -0.07775154281410487, "prediction_mean": 5.196477735042572, "prediction_sd": 0.11034170708796347}, "test": {"rmse": 1.581636979081477, "mae": 1.135420721370697, "pearson": 0.5024410649427559, "prediction_mean": 5.272088158130646, "prediction_sd": 0.15117328292821544}}
+seed=45 epoch=01 train_rmse=2.5903 val_rmse=1.2620
+seed=45 epoch=02 train_rmse=1.4996 val_rmse=1.9094
+seed=45 epoch=03 train_rmse=1.3466 val_rmse=1.2863
+seed=45 epoch=04 train_rmse=1.2880 val_rmse=1.4783
+seed=45 epoch=05 train_rmse=1.2621 val_rmse=1.2909
+seed=45 epoch=06 train_rmse=1.1367 val_rmse=1.2574
+seed=45 epoch=07 train_rmse=1.0526 val_rmse=1.3078
+seed=45 epoch=08 train_rmse=1.0197 val_rmse=1.3665
+seed=45 epoch=09 train_rmse=1.0537 val_rmse=1.3910
+seed=45 epoch=10 train_rmse=0.9359 val_rmse=1.5350
+seed=45 epoch=11 train_rmse=0.9368 val_rmse=1.3332
+{"model": "pepdaf", "seed": 45, "best_epoch": 6, "stopped_epoch": 11, "val": {"rmse": 1.25739983831596, "mae": 0.9960036322593687, "pearson": 0.0011021279004249616, "prediction_mean": 5.5703529715538025, "prediction_sd": 0.4286828031320892}, "test": {"rmse": 1.3260312818113287, "mae": 1.003717116859436, "pearson": 0.5826660637566669, "prediction_mean": 5.528772306442261, "prediction_sd": 0.7595265466661762}}

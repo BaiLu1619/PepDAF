@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pepdaf-repro"
+version = "0.1.0"
+description = "A local reproduction of PepDAF protein–peptide affinity prediction"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = {file = "LICENSE"}
+dependencies = [
+    "biopython>=1.80,<2",
+    "numpy>=1.24,<2",
+    "scipy>=1.10,<2",
+    "networkx>=2.8,<4",
+    "rdkit-pypi==2022.9.5",
+    "tqdm>=4.65,<5",
+    "transformers==4.30.2",
+    "torch==2.0.1",
+    "torch-geometric==2.6.1",
+]
+
+[project.optional-dependencies]
+# Install from the PyG wheel index that matches the local torch build.
+pyg-extra = [
+    "torch-cluster==1.6.3",
+]
+
+[tool.setuptools.packages.find]
+include = ["pepdaf*"]
